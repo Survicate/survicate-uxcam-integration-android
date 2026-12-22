@@ -7,7 +7,7 @@ plugins {
     `maven-publish`
 }
 
-ext.set("lib_version", "1.12.0")
+ext.set("lib_version", "1.13.0")
 
 android {
     namespace = "com.survicate.uxcam.integration"
